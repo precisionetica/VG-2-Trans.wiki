@@ -1,4 +1,4 @@
-Mac silicon as revolutionized the way that gaming is accessible two millions of creatives.
+Mac silicon as revolutionized the way that gaming is accessible to millions of creatives.
 
 Not only are they becoming very capable gaming machines.They are becoming very capable machine learning devices as well as game development.
 
